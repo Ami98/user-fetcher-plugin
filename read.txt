@@ -1,0 +1,45 @@
+https://chatgpt.com/share/69de77c2-0b78-8324-b9fd-f7127a52f6c1
+
+
+🔥 FINAL COMPLETE FLOW (STEP-BY-STEP)
+1. WordPress loads plugin
+   ↓
+2. Main file runs
+   ↓
+3. JS + shortcode registered
+   ↓
+4. User opens page
+   ↓
+5. Shortcode runs → frontend.php loads
+   ↓
+6. User clicks button
+   ↓
+7. app.js sends AJAX request
+   ↓
+8. admin-ajax.php receives request
+   ↓
+9. WordPress checks action name
+   ↓
+10. Runs ufp_fetch_users()
+   ↓
+11. Calls API function
+   ↓
+12. External API returns data
+   ↓
+13. Data sanitized
+   ↓
+14. JSON sent back
+   ↓
+15. JS receives data
+   ↓
+16. UI updates
+
+
+
+// user -fetcher-plugin.php -> frontend.php -> frontend JavaScript (app.js) -> WordPress (admin-ajax.php) -> PHP (ajax-handler.php) -> External API (api-handler.php) -> PHP (ajax-handler.php) -> WordPress (admin-ajax.php) -> JavaScript (app.js) 
+
+
+FINAL UNDERSTANDING (IMPORTANT)
+
+👉 You did NOT call API directly from JS
+👉 You used WordPress as middle layer
